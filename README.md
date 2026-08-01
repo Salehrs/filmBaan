@@ -2,7 +2,7 @@
 
 مرجع فیلم و سریال فارسی با رابط کاربری RTL و داده‌های [TheMovieDB](https://www.themoviedb.org/).
 
-**[=> مشاهده سایت](https://sinakas.vercel.app)**
+**[=> مشاهده سایت](https://web-pi-ten-35.vercel.app/)**
 
 ![سیناکس](https://img.shields.io/badge/سیناکس-Movie%20%26%20TV%20Reference-e50914?style=for-the-badge&labelColor=0f1014)
 ![Next.js](https://img.shields.io/badge/Next.js-16-black?style=for-the-badge&logo=next.js)
