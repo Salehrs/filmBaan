@@ -1,0 +1,27 @@
+{
+  "url": "https://www.primevideo.com/region/eu/privacyprefs/primevideo/partners",
+  "desktop": {
+    "title": "Cookie Preferences",
+    "h1": "Customise third-party advertising cookies",
+    "ogImage": null,
+    "desc": null,
+    "hero": null,
+    "actionButtons": [],
+    "facts": [],
+    "images": [],
+    "sections": [],
+    "cast": []
+  },
+  "mobile": {
+    "title": "Cookie Preferences",
+    "h1": "Customise third-party advertising cookies",
+    "ogImage": null,
+    "desc": null,
+    "hero": null,
+    "actionButtons": [],
+    "facts": [],
+    "images": [],
+    "sections": [],
+    "cast": []
+  }
+}

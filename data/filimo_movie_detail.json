@@ -1,0 +1,139 @@
+{
+  "url": "https://www.filimo.com/m/dwu7y",
+  "tokens": {
+    "url": "https://www.filimo.com/m/dwu7y",
+    "document": {
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(34, 34, 34)",
+      "fontFamily": "\"Times New Roman\""
+    },
+    "body": {
+      "bg": "rgb(21, 21, 21)",
+      "color": "rgb(34, 34, 34)",
+      "fontFamily": "variableFont, IRANSans",
+      "fontSize": "10px"
+    },
+    "cssVars": {},
+    "rootVars": {},
+    "selectors": {
+      "header": {
+        "bg": "rgb(21, 21, 21)",
+        "color": "rgb(34, 34, 34)",
+        "fontFamily": "variableFont, IRANSans",
+        "fontSize": "10px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "padding": "0px"
+      },
+      "main": {
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(34, 34, 34)",
+        "fontFamily": "variableFont, IRANSans",
+        "fontSize": "10px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "padding": "0px"
+      },
+      "footer": null,
+      "firstSection": null,
+      "hero": null,
+      "card": {
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(34, 34, 34)",
+        "fontFamily": "variableFont, IRANSans",
+        "fontSize": "10px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "padding": "0px"
+      },
+      "button": null,
+      "input": null
+    }
+  },
+  "desktop": {
+    "title": "🎥 فیلم زن و بچه | اکران آنلاین با بالاترین کیفیت | فیلیمو",
+    "h1": null,
+    "ogImage": null,
+    "desc": "",
+    "hero": null,
+    "actionButtons": [],
+    "facts": [],
+    "images": [
+      {
+        "src": "https://www.filimo.com/asparagus/asp-r/dark/assets/images/logo/main/fa-filimo-dark-logo-v2.svg",
+        "ratio": 3.01,
+        "className": "",
+        "width": 74
+      },
+      {
+        "src": "https://www.filimo.com/asparagus/asp-r/dark/assets/images/logo/main/fa-filimo-dark-logo-v2.svg",
+        "ratio": 3.01,
+        "className": "",
+        "width": 0
+      },
+      {
+        "src": "https://static.cdn.asset.filimo.com/flmt/mov_cvr_filimo_hor_176913_339.jpg?width=&quality=50&sharpen=50&secret=Ik1gpJh25tW9e1zcXpXnvA",
+        "ratio": 1.78,
+        "className": "",
+        "width": 1440
+      },
+      {
+        "src": "https://static.cdn.asset.filimo.com/flmt/mov_logo_176913_603.png?width=400&quality=50&secret=QBZ4JwKZzkbhCpn7abq0eA",
+        "ratio": 1.67,
+        "className": "",
+        "width": 130
+      },
+      {
+        "src": "https://static.cdn.asset.filimo.com/flmt/mov_177429_347934-b.jpg?width=300&quality=50&sharpen=80&secret=eRgmFRWhGwO1tw-bHI1SYw",
+        "ratio": 0.75,
+        "className": "",
+        "width": 158.5
+      }
+    ],
+    "sections": [],
+    "cast": []
+  },
+  "mobile": {
+    "title": "🎥 فیلم زن و بچه | اکران آنلاین با بالاترین کیفیت | فیلیمو",
+    "h1": null,
+    "ogImage": null,
+    "desc": "",
+    "hero": null,
+    "actionButtons": [],
+    "facts": [],
+    "images": [
+      {
+        "src": "https://www.filimo.com/asparagus/asp-r/dark/assets/images/logo/main/fa-filimo-dark-logo-v2.svg",
+        "ratio": 3.01,
+        "className": "",
+        "width": 0
+      },
+      {
+        "src": "https://www.filimo.com/asparagus/asp-r/dark/assets/images/logo/main/fa-filimo-dark-logo-v2.svg",
+        "ratio": 3.01,
+        "className": "",
+        "width": 74
+      },
+      {
+        "src": "https://static.cdn.asset.filimo.com/flmt/mov_cvr_filimo_hor_176913_339.jpg?width=&quality=50&sharpen=50&secret=Ik1gpJh25tW9e1zcXpXnvA",
+        "ratio": 1.78,
+        "className": "",
+        "width": 390
+      },
+      {
+        "src": "https://static.cdn.asset.filimo.com/flmt/mov_logo_176913_603.png?width=400&quality=50&secret=QBZ4JwKZzkbhCpn7abq0eA",
+        "ratio": 1.67,
+        "className": "",
+        "width": 130
+      },
+      {
+        "src": "https://static.cdn.asset.filimo.com/flmt/mov_177429_347934-b.jpg?width=300&quality=50&sharpen=80&secret=eRgmFRWhGwO1tw-bHI1SYw",
+        "ratio": 0.75,
+        "className": "",
+        "width": 167
+      }
+    ],
+    "sections": [],
+    "cast": []
+  }
+}

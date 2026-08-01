@@ -1,0 +1,461 @@
+{
+  "home_desktop": {
+    "tokens": {
+      "url": "https://www.filimo.com/",
+      "document": {
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(34, 34, 34)",
+        "fontFamily": "\"Times New Roman\""
+      },
+      "body": {
+        "bg": "rgb(21, 21, 21)",
+        "color": "rgb(34, 34, 34)",
+        "fontFamily": "variableFont, IRANSans",
+        "fontSize": "10px"
+      },
+      "cssVars": {},
+      "rootVars": {},
+      "selectors": {
+        "header": {
+          "bg": "rgb(21, 21, 21)",
+          "color": "rgb(34, 34, 34)",
+          "fontFamily": "variableFont, IRANSans",
+          "fontSize": "10px",
+          "fontWeight": "400",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "main": {
+          "bg": "rgba(0, 0, 0, 0)",
+          "color": "rgb(34, 34, 34)",
+          "fontFamily": "variableFont, IRANSans",
+          "fontSize": "10px",
+          "fontWeight": "400",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "footer": null,
+        "firstSection": null,
+        "hero": null,
+        "card": {
+          "bg": "rgba(0, 0, 0, 0)",
+          "color": "rgb(34, 34, 34)",
+          "fontFamily": "variableFont, IRANSans",
+          "fontSize": "10px",
+          "fontWeight": "400",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "button": null,
+        "input": null
+      }
+    },
+    "sections": [
+      {
+        "index": 0,
+        "tag": "div",
+        "className": "H_fsxjwhKW section-cms-wrapper container TRT51jqc11",
+        "heading": "ویژه",
+        "cardCount": 23,
+        "linkCount": 13,
+        "imgCount": 11,
+        "gridColumns": "none",
+        "firstCardMeta": {
+          "className": "ZbkUPxfQv7 absolute width-100 flex items-center justify-between",
+          "bg": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "ratio": 6.52,
+          "hasImage": false,
+          "imageClass": null,
+          "imgRatio": null,
+          "texts": [],
+          "badges": []
+        }
+      },
+      {
+        "index": 1,
+        "tag": "div",
+        "className": "undefined section-cms-wrapper container TRT51jqc11",
+        "heading": "داغ‌ترین‌ها",
+        "cardCount": 0,
+        "linkCount": 20,
+        "imgCount": 13,
+        "gridColumns": null,
+        "firstCardMeta": null
+      },
+      {
+        "index": 2,
+        "tag": "div",
+        "className": "H_fsxjwhKW section-cms-wrapper container TRT51jqc11",
+        "heading": "سریال های اختصاصی فیلیمو",
+        "cardCount": 18,
+        "linkCount": 8,
+        "imgCount": 6,
+        "gridColumns": "none",
+        "firstCardMeta": {
+          "className": "iwEAhKT3Mm absolute width-100 flex items-center justify-between",
+          "bg": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "ratio": 6.52,
+          "hasImage": false,
+          "imageClass": null,
+          "imgRatio": null,
+          "texts": [],
+          "badges": []
+        }
+      },
+      {
+        "index": 3,
+        "tag": "div",
+        "className": "H_fsxjwhKW section-cms-wrapper container TRT51jqc11",
+        "heading": "اکران آنلاین فیلیمو",
+        "cardCount": 12,
+        "linkCount": 6,
+        "imgCount": 4,
+        "gridColumns": "none",
+        "firstCardMeta": {
+          "className": "iwEAhKT3Mm absolute width-100 flex items-center justify-between",
+          "bg": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "ratio": 6.52,
+          "hasImage": false,
+          "imageClass": null,
+          "imgRatio": null,
+          "texts": [
+            "اکران آنلاین"
+          ],
+          "badges": []
+        }
+      }
+    ],
+    "headerFooter": {
+      "header": {
+        "className": "width-100 fixed QT8n3svSr9 AOprf4ymRG dTBaTBSyBh",
+        "bg": "rgb(21, 21, 21)",
+        "color": "rgb(34, 34, 34)",
+        "height": 67,
+        "children": [
+          {
+            "tag": "div",
+            "text": "",
+            "href": null,
+            "iconClass": null
+          },
+          {
+            "tag": "nav",
+            "text": "فیلمانیمیشنکمدیوحشتاکشنهیجان انگیزجنگیعل",
+            "href": "/",
+            "iconClass": null
+          }
+        ]
+      },
+      "footer": null
+    }
+  },
+  "home_tablet": {
+    "tokens": {
+      "url": "https://www.filimo.com/",
+      "document": {
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(34, 34, 34)",
+        "fontFamily": "\"Times New Roman\""
+      },
+      "body": {
+        "bg": "rgb(21, 21, 21)",
+        "color": "rgb(34, 34, 34)",
+        "fontFamily": "variableFont, IRANSans",
+        "fontSize": "10px"
+      },
+      "cssVars": {},
+      "rootVars": {},
+      "selectors": {
+        "header": {
+          "bg": "rgb(21, 21, 21)",
+          "color": "rgb(34, 34, 34)",
+          "fontFamily": "variableFont, IRANSans",
+          "fontSize": "10px",
+          "fontWeight": "400",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "main": {
+          "bg": "rgba(0, 0, 0, 0)",
+          "color": "rgb(34, 34, 34)",
+          "fontFamily": "variableFont, IRANSans",
+          "fontSize": "10px",
+          "fontWeight": "400",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "footer": null,
+        "firstSection": null,
+        "hero": null,
+        "card": {
+          "bg": "rgba(0, 0, 0, 0)",
+          "color": "rgb(34, 34, 34)",
+          "fontFamily": "variableFont, IRANSans",
+          "fontSize": "10px",
+          "fontWeight": "400",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "button": null,
+        "input": null
+      }
+    },
+    "sections": [
+      {
+        "index": 0,
+        "tag": "div",
+        "className": "H_fsxjwhKW section-cms-wrapper container TRT51jqc11",
+        "heading": "ویژه",
+        "cardCount": 23,
+        "linkCount": 13,
+        "imgCount": 11,
+        "gridColumns": "none",
+        "firstCardMeta": {
+          "className": "ZbkUPxfQv7 absolute width-100 flex items-center justify-between",
+          "bg": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "ratio": 6.02,
+          "hasImage": false,
+          "imageClass": null,
+          "imgRatio": null,
+          "texts": [],
+          "badges": []
+        }
+      },
+      {
+        "index": 1,
+        "tag": "div",
+        "className": "undefined section-cms-wrapper container TRT51jqc11",
+        "heading": "داغ‌ترین‌ها",
+        "cardCount": 0,
+        "linkCount": 12,
+        "imgCount": 7,
+        "gridColumns": null,
+        "firstCardMeta": null
+      },
+      {
+        "index": 2,
+        "tag": "div",
+        "className": "H_fsxjwhKW section-cms-wrapper container TRT51jqc11",
+        "heading": "سریال های اختصاصی فیلیمو",
+        "cardCount": 12,
+        "linkCount": 6,
+        "imgCount": 4,
+        "gridColumns": "none",
+        "firstCardMeta": {
+          "className": "iwEAhKT3Mm absolute width-100 flex items-center justify-between",
+          "bg": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "ratio": 6.02,
+          "hasImage": false,
+          "imageClass": null,
+          "imgRatio": null,
+          "texts": [],
+          "badges": []
+        }
+      },
+      {
+        "index": 3,
+        "tag": "div",
+        "className": "H_fsxjwhKW section-cms-wrapper container TRT51jqc11",
+        "heading": "اکران آنلاین فیلیمو",
+        "cardCount": 12,
+        "linkCount": 6,
+        "imgCount": 4,
+        "gridColumns": "none",
+        "firstCardMeta": {
+          "className": "iwEAhKT3Mm absolute width-100 flex items-center justify-between",
+          "bg": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "ratio": 6.02,
+          "hasImage": false,
+          "imageClass": null,
+          "imgRatio": null,
+          "texts": [
+            "اکران آنلاین"
+          ],
+          "badges": []
+        }
+      }
+    ],
+    "headerFooter": {
+      "header": {
+        "className": "width-100 fixed QT8n3svSr9 AOprf4ymRG dTBaTBSyBh",
+        "bg": "rgb(21, 21, 21)",
+        "color": "rgb(34, 34, 34)",
+        "height": 115,
+        "children": [
+          {
+            "tag": "div",
+            "text": "",
+            "href": null,
+            "iconClass": null
+          },
+          {
+            "tag": "nav",
+            "text": "فیلمانیمیشنکمدیوحشتاکشنهیجان انگیزجنگیعل",
+            "href": "/",
+            "iconClass": null
+          }
+        ]
+      },
+      "footer": null
+    }
+  },
+  "home_mobile": {
+    "tokens": {
+      "url": "https://www.filimo.com/",
+      "document": {
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(34, 34, 34)",
+        "fontFamily": "\"Times New Roman\""
+      },
+      "body": {
+        "bg": "rgb(21, 21, 21)",
+        "color": "rgb(34, 34, 34)",
+        "fontFamily": "variableFont, IRANSans",
+        "fontSize": "10px"
+      },
+      "cssVars": {},
+      "rootVars": {},
+      "selectors": {
+        "header": {
+          "bg": "rgb(21, 21, 21)",
+          "color": "rgb(34, 34, 34)",
+          "fontFamily": "variableFont, IRANSans",
+          "fontSize": "10px",
+          "fontWeight": "400",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "main": {
+          "bg": "rgba(0, 0, 0, 0)",
+          "color": "rgb(34, 34, 34)",
+          "fontFamily": "variableFont, IRANSans",
+          "fontSize": "10px",
+          "fontWeight": "400",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "footer": null,
+        "firstSection": null,
+        "hero": null,
+        "card": {
+          "bg": "rgba(0, 0, 0, 0)",
+          "color": "rgb(34, 34, 34)",
+          "fontFamily": "variableFont, IRANSans",
+          "fontSize": "10px",
+          "fontWeight": "400",
+          "radius": "0px",
+          "padding": "0px"
+        },
+        "button": null,
+        "input": null
+      }
+    },
+    "sections": [
+      {
+        "index": 0,
+        "tag": "div",
+        "className": "H_fsxjwhKW section-cms-wrapper container TRT51jqc11",
+        "heading": "ویژه",
+        "cardCount": 23,
+        "linkCount": 13,
+        "imgCount": 11,
+        "gridColumns": "none",
+        "firstCardMeta": {
+          "className": "ZbkUPxfQv7 absolute width-100 flex items-center justify-between",
+          "bg": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "ratio": 8.65,
+          "hasImage": false,
+          "imageClass": null,
+          "imgRatio": null,
+          "texts": [],
+          "badges": []
+        }
+      },
+      {
+        "index": 1,
+        "tag": "div",
+        "className": "undefined section-cms-wrapper container TRT51jqc11",
+        "heading": "داغ‌ترین‌ها",
+        "cardCount": 0,
+        "linkCount": 8,
+        "imgCount": 3,
+        "gridColumns": null,
+        "firstCardMeta": null
+      },
+      {
+        "index": 2,
+        "tag": "div",
+        "className": "H_fsxjwhKW section-cms-wrapper container TRT51jqc11",
+        "heading": "سریال های اختصاصی فیلیمو",
+        "cardCount": 6,
+        "linkCount": 4,
+        "imgCount": 2,
+        "gridColumns": "none",
+        "firstCardMeta": {
+          "className": "iwEAhKT3Mm absolute width-100 flex items-center justify-between",
+          "bg": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "ratio": 8.65,
+          "hasImage": false,
+          "imageClass": null,
+          "imgRatio": null,
+          "texts": [],
+          "badges": []
+        }
+      },
+      {
+        "index": 3,
+        "tag": "div",
+        "className": "H_fsxjwhKW section-cms-wrapper container TRT51jqc11",
+        "heading": "اکران آنلاین فیلیمو",
+        "cardCount": 6,
+        "linkCount": 4,
+        "imgCount": 2,
+        "gridColumns": "none",
+        "firstCardMeta": {
+          "className": "iwEAhKT3Mm absolute width-100 flex items-center justify-between",
+          "bg": "rgba(0, 0, 0, 0)",
+          "radius": "0px",
+          "ratio": 8.65,
+          "hasImage": false,
+          "imageClass": null,
+          "imgRatio": null,
+          "texts": [
+            "اکران آنلاین"
+          ],
+          "badges": []
+        }
+      }
+    ],
+    "headerFooter": {
+      "header": {
+        "className": "width-100 fixed QT8n3svSr9 AOprf4ymRG dTBaTBSyBh",
+        "bg": "rgb(21, 21, 21)",
+        "color": "rgb(34, 34, 34)",
+        "height": 144,
+        "children": [
+          {
+            "tag": "div",
+            "text": "",
+            "href": null,
+            "iconClass": null
+          },
+          {
+            "tag": "nav",
+            "text": "فیلمانیمیشنکمدیوحشتاکشنهیجان انگیزجنگیعل",
+            "href": "/",
+            "iconClass": null
+          }
+        ]
+      },
+      "footer": null
+    }
+  }
+}

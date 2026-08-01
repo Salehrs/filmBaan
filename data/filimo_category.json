@@ -1,0 +1,77 @@
+{
+  "url": "https://www.filimo.com/movies",
+  "tokens": {
+    "url": "https://www.filimo.com/movies",
+    "document": {
+      "bg": "rgba(0, 0, 0, 0)",
+      "color": "rgb(34, 34, 34)",
+      "fontFamily": "\"Times New Roman\""
+    },
+    "body": {
+      "bg": "rgb(21, 21, 21)",
+      "color": "rgb(34, 34, 34)",
+      "fontFamily": "variableFont, IRANSans",
+      "fontSize": "10px"
+    },
+    "cssVars": {},
+    "rootVars": {},
+    "selectors": {
+      "header": {
+        "bg": "rgb(21, 21, 21)",
+        "color": "rgb(34, 34, 34)",
+        "fontFamily": "variableFont, IRANSans",
+        "fontSize": "10px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "padding": "0px"
+      },
+      "main": {
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(34, 34, 34)",
+        "fontFamily": "variableFont, IRANSans",
+        "fontSize": "10px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "padding": "0px"
+      },
+      "footer": null,
+      "firstSection": null,
+      "hero": null,
+      "card": {
+        "bg": "rgba(0, 0, 0, 0)",
+        "color": "rgb(34, 34, 34)",
+        "fontFamily": "variableFont, IRANSans",
+        "fontSize": "10px",
+        "fontWeight": "400",
+        "radius": "0px",
+        "padding": "0px"
+      },
+      "button": null,
+      "input": null
+    }
+  },
+  "sections": [],
+  "headerFooter": {
+    "header": {
+      "className": "width-100 fixed AOprf4ymRG dTBaTBSyBh",
+      "bg": "rgb(21, 21, 21)",
+      "color": "rgb(34, 34, 34)",
+      "height": 67,
+      "children": [
+        {
+          "tag": "div",
+          "text": "",
+          "href": null,
+          "iconClass": null
+        },
+        {
+          "tag": "nav",
+          "text": "فیلمانیمیشنکمدیوحشتاکشنهیجان انگیزجنگیعل",
+          "href": "/",
+          "iconClass": null
+        }
+      ]
+    },
+    "footer": null
+  }
+}

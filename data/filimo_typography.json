@@ -1,0 +1,105 @@
+{
+  "fontFamilies": [
+    "variableFont"
+  ],
+  "scale": [
+    {
+      "css": "10px|400|variableFont",
+      "lineHeight": "normal",
+      "samples": [
+        {
+          "tag": "SPAN",
+          "text": "اکران آنلاین"
+        },
+        {
+          "tag": "SPAN",
+          "text": "اکران آنلاین"
+        }
+      ]
+    },
+    {
+      "css": "10px|550|variableFont",
+      "lineHeight": "normal",
+      "samples": [
+        {
+          "tag": "SPAN",
+          "text": "قوانین"
+        },
+        {
+          "tag": "SPAN",
+          "text": "به ما بپیوندید"
+        }
+      ]
+    },
+    {
+      "css": "12px|550|variableFont",
+      "lineHeight": "normal",
+      "samples": [
+        {
+          "tag": "SPAN",
+          "text": "انیمیشن"
+        },
+        {
+          "tag": "SPAN",
+          "text": "کمدی"
+        }
+      ]
+    },
+    {
+      "css": "12px|400|variableFont",
+      "lineHeight": "normal",
+      "samples": [
+        {
+          "tag": "SPAN",
+          "text": "2.4/10"
+        },
+        {
+          "tag": "P",
+          "text": "اکشن, کمدی"
+        }
+      ]
+    },
+    {
+      "css": "12px|430|variableFont",
+      "lineHeight": "normal",
+      "samples": [
+        {
+          "tag": "SPAN",
+          "text": "اخراجی ها ۳"
+        },
+        {
+          "tag": "SPAN",
+          "text": "کفایت مذاکرات"
+        }
+      ]
+    },
+    {
+      "css": "14px|550|variableFont",
+      "lineHeight": "normal",
+      "samples": [
+        {
+          "tag": "SPAN",
+          "text": "اختصاصی"
+        },
+        {
+          "tag": "SPAN",
+          "text": "اختصاصی"
+        }
+      ]
+    },
+    {
+      "css": "16px|700|variableFont",
+      "lineHeight": "normal",
+      "samples": [
+        {
+          "tag": "SPAN",
+          "text": "ویژه"
+        },
+        {
+          "tag": "SPAN",
+          "text": "داغ‌ترین‌ها"
+        }
+      ]
+    }
+  ]
+}

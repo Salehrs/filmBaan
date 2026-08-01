@@ -1,0 +1,139 @@
+{
+  "fontFamilies": [
+    "\"Amazon Ember\""
+  ],
+  "scale": [
+    {
+      "css": "14px|400|\"Amazon Ember\"",
+      "lineHeight": "16px",
+      "samples": [
+        {
+          "tag": "P",
+          "text": "or"
+        }
+      ]
+    },
+    {
+      "css": "15px|400|\"Amazon Ember\"",
+      "lineHeight": "16px",
+      "samples": [
+        {
+          "tag": "A",
+          "text": "Terms and Privacy Notice"
+        },
+        {
+          "tag": "A",
+          "text": "Cookie Notice"
+        }
+      ]
+    },
+    {
+      "css": "16px|400|\"Amazon Ember\"",
+      "lineHeight": "16px",
+      "samples": [
+        {
+          "tag": "A",
+          "text": "Cookie Notice"
+        },
+        {
+          "tag": "A",
+          "text": "103 third parties"
+        }
+      ]
+    },
+    {
+      "css": "16px|500|\"Amazon Ember\"",
+      "lineHeight": "16px",
+      "samples": [
+        {
+          "tag": "SPAN",
+          "text": "Home"
+        },
+        {
+          "tag": "SPAN",
+          "text": "Movies"
+        }
+      ]
+    },
+    {
+      "css": "18px|500|\"Amazon Ember\"",
+      "lineHeight": "16px",
+      "samples": [
+        {
+          "tag": "BUTTON",
+          "text": "Clear"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Clear"
+        }
+      ]
+    },
+    {
+      "css": "20px|700|\"Amazon Ember\"",
+      "lineHeight": "16px",
+      "samples": [
+        {
+          "tag": "H2",
+          "text": "Select your cookie preferences"
+        }
+      ]
+    },
+    {
+      "css": "20px|400|\"Amazon Ember\"",
+      "lineHeight": "16px",
+      "samples": [
+        {
+          "tag": "BUTTON",
+          "text": "Accept"
+        },
+        {
+          "tag": "BUTTON",
+          "text": "Decline"
+        }
+      ]
+    },
+    {
+      "css": "20px|500|\"Amazon Ember\"",
+      "lineHeight": "16px",
+      "samples": [
+        {
+          "tag": "A",
+          "text": "Prime member? Sign in"
+        },
+        {
+          "tag": "A",
+          "text": "Start your 30-day free trial"
+        }
+      ]
+    },
+    {
+      "css": "32px|700|\"Amazon Ember\"",
+      "lineHeight": "16px",
+      "samples": [
+        {
+          "tag": "H2",
+          "text": "Watch anywhere"
+        },
+        {
+          "tag": "H2",
+          "text": "X-Ray for more"
+        }
+      ]
+    },
+    {
+      "css": "50px|700|\"Amazon Ember\"",
+      "lineHeight": "16px",
+      "samples": [
+        {
+          "tag": "H1",
+          "text": "Watch movies and TV shows"
+        },
+        {
+          "tag": "H1",
+          "text": "Your favorite subscriptions all in one p"
+        }
+      ]
+    }
+  ]
+}
