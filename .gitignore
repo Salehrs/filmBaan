@@ -9,3 +9,4 @@ next-env.d.ts
 .vercel
 .agents/
 agent/
+skills-lock.json
