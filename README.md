@@ -1,8 +1,8 @@
-# سیناکس | Sinakas
+# فیلم بان | filmBaan
 
 مرجع فیلم و سریال فارسی با رابط کاربری RTL و داده‌های [TheMovieDB](https://www.themoviedb.org/).
 
-![سیناکس](https://img.shields.io/badge/سیناکس-Movie%20%26%20TV%20Reference-e50914?style=for-the-badge&labelColor=0f1014)
+![فیلم بان](https://img.shields.io/badge/فیلم%20بان-Movie%20%26%20TV%20Reference-e50914?style=for-the-badge&labelColor=0f1014)
 ![Next.js](https://img.shields.io/badge/Next.js-16-black?style=for-the-badge&logo=next.js)
 ![Tailwind](https://img.shields.io/badge/Tailwind-v4-06b6d4?style=for-the-badge&logo=tailwindcss)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5-blue?style=for-the-badge&logo=typescript)
@@ -24,7 +24,7 @@
 
 | صفحه اصلی | جزییات فیلم | جستجو |
 |:---:|:---:|:---:|
-| ![Home](https://github.com/Salehrs/sinakas/raw/main/screenshots/home.png) | ![Detail](https://github.com/Salehrs/sinakas/raw/main/screenshots/detail.png) | ![Search](https://github.com/Salehrs/sinakas/raw/main/screenshots/search.png) |
+| ![Home](https://github.com/Salehrs/filmBaan/raw/main/screenshots/home.png) | ![Detail](https://github.com/Salehrs/filmBaan/raw/main/screenshots/detail.png) | ![Search](https://github.com/Salehrs/filmBaan/raw/main/screenshots/search.png) |
 
 ## نصب و اجرا (لوکال)
 
@@ -32,8 +32,8 @@
 
 2. **کلون و نصب**:
    ```bash
-   git clone https://github.com/Salehrs/sinakas.git
-   cd sinakas/web
+   git clone https://github.com/Salehrs/filmBaan.git
+   cd filmBaan/web
    npm install
    ```
 
@@ -58,7 +58,7 @@
 
 ### Vercel (پیشنهادی)
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/Salehrs/sinakas&root-directory=web&env=TMDB_ACCESS_TOKEN,TMDB_API_KEY,TMDB_LANGUAGE)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/Salehrs/filmBaan&root-directory=web&env=TMDB_ACCESS_TOKEN,TMDB_API_KEY,TMDB_LANGUAGE)
 
 1. روی دکمه بالا بزن یا از داشبورد Vercel استفاده کن
 2. **Root Directory**: `web`
@@ -73,7 +73,7 @@
 ### ساختار پروژه
 
 ```
-sinakas/
+filmBaan/
 ├── data/                    # دیتای اسکرپ‌شده از فیلیمو
 ├── scraper/                 # اسکریپت‌های Playwright
 └── web/                     # اپلیکیشن Next.js

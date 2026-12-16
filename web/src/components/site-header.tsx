@@ -53,7 +53,7 @@ export function SiteHeader() {
                 <span className="flex size-8 items-center justify-center rounded-lg bg-brand text-white">
                   <Clapperboard className="size-4" />
                 </span>
-                سیناکس
+                فیلم بان
               </SheetTitle>
             </SheetHeader>
             <div className="space-y-1 p-4">

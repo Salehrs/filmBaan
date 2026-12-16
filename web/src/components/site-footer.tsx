@@ -39,7 +39,7 @@ export function SiteFooter() {
                 <Clapperboard className="size-4" />
               </span>
               <span className="text-lg font-extrabold">
-                سینا<span className="text-brand">کس</span>
+                فیلم<span className="text-brand">بان</span>
               </span>
             </Link>
             <p className="mt-3 max-w-xs text-sm leading-6 text-muted-foreground">
@@ -68,7 +68,7 @@ export function SiteFooter() {
         </div>
 
         <div className="mt-10 flex flex-col items-center justify-between gap-3 border-t border-border/60 pt-6 text-xs text-muted-foreground sm:flex-row">
-          <p>© {new Date().getFullYear()} سیناکس — ساخته‌شده با Next.js و Tailwind</p>
+          <p>© {new Date().getFullYear()} فیلم بان — ساخته‌شده با Next.js و Tailwind</p>
           <p className="flex items-center gap-1.5">
             منبع داده: TheMovieDB
           </p>
