@@ -99,7 +99,7 @@ export function SiteHeader() {
             <Clapperboard className="size-4" />
           </span>
           <span className="text-lg font-extrabold tracking-tight">
-            سینا<span className="text-brand">کس</span>
+            فیلم<span className="text-brand">بان</span>
           </span>
         </Link>
 
